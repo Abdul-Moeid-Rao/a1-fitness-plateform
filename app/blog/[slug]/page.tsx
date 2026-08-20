@@ -54,7 +54,7 @@ export default async function BlogDetailPage({ params }: Props) {
       </div>
 
       <div className="prose-invert max-w-none space-y-4 text-gray-300 leading-relaxed">
-        {article.content.split("\n").map((paragraph, i) =>
+        {article.content.split("\n").map((paragraph: string, i: number) =>
           paragraph.trim() ? <p key={i}>{paragraph}</p> : null
         )}
       </div>
