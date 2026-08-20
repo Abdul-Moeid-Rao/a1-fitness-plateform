@@ -1,0 +1,269 @@
+
+> lift-club-fitness@0.1.0 dev
+> next dev
+
+▲ Next.js 16.3.0 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://10.15.163.42:3000
+- Environments: .env
+✓ Ready in 1979ms
+✓ Running next.config.ts took 202ms
+
+○ Compiling /exercises ...
+ GET /exercises?muscle=chest 200 in 16.0s (next.js: 10.8s, application-code: 5.2s)
+○ Compiling /api/auth/[...all] ...
+ GET /api/auth/get-session 200 in 12.9s (next.js: 12.1s, application-code: 848ms)
+ GET / 200 in 3.2s (next.js: 2.8s, application-code: 426ms)
+ GET /api/auth/get-session 200 in 77ms (next.js: 45ms, application-code: 32ms)
+ GET /exercises 200 in 2.5s (next.js: 23ms, application-code: 2.4s)
+ GET /api/auth/get-session 200 in 64ms (next.js: 30ms, application-code: 34ms)
+○ Compiling /calculators ...
+ GET /calculators 200 in 9.5s (next.js: 8.4s, application-code: 1149ms)
+ GET /api/auth/get-session 200 in 166ms (next.js: 135ms, application-code: 31ms)
+ GET /blog 200 in 12.2s (next.js: 2.8s, application-code: 9.4s)
+ GET /api/auth/get-session 200 in 121ms (next.js: 85ms, application-code: 36ms)
+ GET /about 200 in 1785ms (next.js: 1389ms, application-code: 396ms)
+ GET /api/auth/get-session 200 in 115ms (next.js: 82ms, application-code: 33ms)
+ GET /contact 200 in 2.4s (next.js: 1828ms, application-code: 591ms)
+ GET /api/auth/get-session 200 in 75ms (next.js: 50ms, application-code: 25ms)
+ GET /login 200 in 2.7s (next.js: 2.0s, application-code: 715ms)
+ GET /api/auth/get-session 200 in 115ms (next.js: 43ms, application-code: 72ms)
+ GET /register 200 in 2.3s (next.js: 1661ms, application-code: 595ms)
+ GET /api/auth/get-session 200 in 134ms (next.js: 78ms, application-code: 56ms)
+ GET /faq 200 in 1873ms (next.js: 1462ms, application-code: 411ms)
+ GET /api/auth/get-session 200 in 109ms (next.js: 38ms, application-code: 71ms)
+ GET /privacy 200 in 1750ms (next.js: 1400ms, application-code: 350ms)
+ GET /api/auth/get-session 200 in 89ms (next.js: 56ms, application-code: 33ms)
+ GET /terms 200 in 1856ms (next.js: 1457ms, application-code: 399ms)
+ GET /api/auth/get-session 200 in 76ms (next.js: 48ms, application-code: 28ms)
+ GET /forgot-password 200 in 2.6s (next.js: 2.2s, application-code: 393ms)
+ GET /api/auth/get-session 200 in 40ms (next.js: 23ms, application-code: 18ms)
+ GET /reset-password 200 in 2.4s (next.js: 1891ms, application-code: 479ms)
+ GET /api/auth/get-session 200 in 72ms (next.js: 48ms, application-code: 23ms)
+○ Compiling /profile ...
+ GET /profile 307 in 4.7s (next.js: 4.2s, application-code: 531ms)
+ GET /login 200 in 301ms (next.js: 29ms, application-code: 272ms)
+ GET /api/auth/get-session 200 in 57ms (next.js: 33ms, application-code: 24ms)
+ GET /exercises?muscle=chest 200 in 2.1s (next.js: 50ms, application-code: 2.1s)
+ GET /api/auth/get-session 200 in 44ms (next.js: 20ms, application-code: 23ms)
+ GET /api/auth/get-session 200 in 161ms (next.js: 45ms, application-code: 116ms)
+ GET /exercises?muscle=chest 200 in 2.7s (next.js: 101ms, application-code: 2.6s)
+ GET /api/auth/get-session 200 in 51ms (next.js: 28ms, application-code: 22ms)
+ GET /exercises?muscle=chest&muscle=arms 200 in 1969ms (next.js: 14ms, application-code: 1955ms)
+ GET /exercises?muscle=chest&muscle=arms 200 in 572ms (next.js: 17ms, application-code: 555ms)
+ GET /api/auth/get-session 200 in 65ms (next.js: 30ms, application-code: 35ms)
+ GET /exercises?muscle=chest 200 in 1905ms (next.js: 13ms, application-code: 1893ms)
+ GET /exercises?equipment=machine&muscle=chest 200 in 391ms (next.js: 13ms, application-code: 379ms)
+ GET /exercises?difficulty=beginner&muscle=chest&equipment=machine 200 in 372ms (next.js: 11ms, application-code: 361ms)
+ GET /calculators 200 in 70ms (next.js: 19ms, application-code: 51ms)
+ GET /blog 200 in 2.3s (next.js: 54ms, application-code: 2.3s)
+ GET /about 200 in 96ms (next.js: 53ms, application-code: 43ms)
+ GET /contact 200 in 97ms (next.js: 52ms, application-code: 46ms)
+ GET /login 200 in 94ms (next.js: 47ms, application-code: 47ms)
+ GET /register 200 in 87ms (next.js: 48ms, application-code: 39ms)
+ POST /api/auth/sign-up/email 200 in 3.2s (next.js: 32ms, application-code: 3.2s)
+ GET /api/auth/get-session 200 in 703ms (next.js: 21ms, application-code: 682ms)
+ GET /profile 200 in 3.1s (next.js: 93ms, application-code: 3.0s)
+ PATCH /api/profile 200 in 5.5s (next.js: 2.9s, application-code: 2.6s)
+ GET /profile 200 in 2.6s (next.js: 17ms, application-code: 2.6s)
+ GET /profile 200 in 1283ms (next.js: 28ms, application-code: 1255ms)
+ GET / 200 in 120ms (next.js: 64ms, application-code: 56ms)
+ POST /api/auth/sign-out 200 in 2.1s (next.js: 21ms, application-code: 2.1s)
+ GET /api/auth/get-session 200 in 34ms (next.js: 10ms, application-code: 25ms)
+ GET /api/auth/get-session 200 in 52ms (next.js: 27ms, application-code: 24ms)
+ GET / 200 in 1232ms (next.js: 266ms, application-code: 966ms)
+ GET /api/auth/get-session 200 in 256ms (next.js: 105ms, application-code: 150ms)
+⨯ Error: [object ErrorEvent]
+    at ignore-listed frames {
+  digest: '3852955095@E394'
+}
+ GET /exercises 200 in 13.3s (next.js: 60ms, application-code: 13.2s)
+[browser] Uncaught Error: ErrorEvent
+ GET /exercises 200 in 9.7s (next.js: 67ms, application-code: 9.7s)
+ GET /api/auth/get-session 200 in 155ms (next.js: 84ms, application-code: 71ms)
+ GET / 200 in 290ms (next.js: 74ms, application-code: 217ms)
+ GET /calculators 200 in 678ms (next.js: 419ms, application-code: 258ms)
+⨯ Error: [object ErrorEvent]
+    at ignore-listed frames {
+  digest: '3852955095@E394'
+}
+ GET /blog 200 in 11.5s (next.js: 139ms, application-code: 11.3s)
+⨯ Error: [object ErrorEvent]
+    at ignore-listed frames {
+  digest: '3852955095@E394'
+}
+ GET /blog 200 in 10.7s (next.js: 54ms, application-code: 10.7s)
+[browser] Uncaught Error: ErrorEvent
+ GET / 200 in 378ms (next.js: 21ms, application-code: 357ms)
+ GET /api/auth/get-session 200 in 82ms (next.js: 39ms, application-code: 43ms)
+ GET /about 200 in 284ms (next.js: 144ms, application-code: 139ms)
+ GET /contact 200 in 328ms (next.js: 185ms, application-code: 142ms)
+⨯ Error: [object ErrorEvent]
+    at ignore-listed frames {
+  digest: '3852955095@E394'
+}
+ GET /blog 200 in 10.8s (next.js: 21ms, application-code: 10.8s)
+ GET / 200 in 141ms (next.js: 17ms, application-code: 124ms)
+✓ Compiled in 5.8s
+ GET / 200 in 326ms (next.js: 145ms, application-code: 180ms)
+✓ Compiled in 2.2s
+ GET / 200 in 562ms (next.js: 251ms, application-code: 311ms)
+✓ Compiled in 1075ms
+ GET /exercises 200 in 2.2s (next.js: 89ms, application-code: 2.1s)
+ GET /exercises 200 in 2.0s (next.js: 32ms, application-code: 1981ms)
+ GET / 200 in 195ms (next.js: 49ms, application-code: 147ms)
+✓ Compiled in 598ms
+ GET / 200 in 452ms (next.js: 150ms, application-code: 302ms)
+✓ Compiled in 1919ms
+ GET / 200 in 356ms (next.js: 49ms, application-code: 307ms)
+ GET /exercises 200 in 2.0s (next.js: 24ms, application-code: 2.0s)
+ GET /exercises 200 in 767ms (next.js: 141ms, application-code: 625ms)
+ GET /calculators 200 in 163ms (next.js: 41ms, application-code: 122ms)
+ GET /blog 200 in 1909ms (next.js: 27ms, application-code: 1882ms)
+✓ Compiled in 1386ms
+ GET /blog 200 in 839ms (next.js: 29ms, application-code: 810ms)
+ GET /about 200 in 261ms (next.js: 112ms, application-code: 149ms)
+ GET /about 200 in 197ms (next.js: 27ms, application-code: 170ms)
+ GET /contact 200 in 286ms (next.js: 183ms, application-code: 102ms)
+✓ Compiled in 1308ms
+[browser] ./app/exercises/page.tsx:171:1
+Error: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  169 |     </div>
+  170 |   );
+> 171 | }
+      | ^
+  172 |
+  173 | function FilterGroup({
+  174 |   title,
+
+Parsing ecmascript source code failed 
+[browser] ./app/exercises/page.tsx:171:1
+Error: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  169 |     </div>
+  170 |   );
+> 171 | }
+      | ^
+  172 |
+  173 | function FilterGroup({
+  174 |   title,
+
+Parsing ecmascript source code failed 
+ GET /contact 200 in 266ms (next.js: 38ms, application-code: 228ms)
+✓ Compiled in 403ms
+ GET /exercises 200 in 2.5s (next.js: 170ms, application-code: 2.4s)
+✓ Compiled in 541ms
+ GET /exercises 200 in 2.3s (next.js: 25ms, application-code: 2.3s)
+ GET /exercises 200 in 2.1s (next.js: 14ms, application-code: 2.1s)
+✓ Compiled in 869ms
+ GET /exercises 200 in 2.6s (next.js: 23ms, application-code: 2.5s)
+ GET /exercises 200 in 854ms (next.js: 21ms, application-code: 833ms)
+ GET /exercises 200 in 2.5s (next.js: 19ms, application-code: 2.5s)
+ GET /exercises 200 in 468ms (next.js: 16ms, application-code: 452ms)
+[browser] ./app/blog/page.tsx:99:1
+Error: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+   97 |     </div>
+   98 |   );
+>  99 | }
+      | ^
+  100 |
+
+Parsing ecmascript source code failed 
+[browser] ./app/contact/page.tsx:132:1
+Error: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  130 |     </div>
+  131 |   );
+> 132 | }
+      | ^
+  133 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./app/contact/page.tsx [Client Component Browser]
+    ./app/contact/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/contact/page.tsx [Client Component SSR]
+    ./app/contact/page.tsx [Server Component] 
+[browser] ./app/faq/page.tsx:65:1
+Error: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  63 |     </div>
+  64 |   );
+> 65 | }
+     | ^
+  66 |
+
+Parsing ecmascript source code failed 
+[browser] ./app/faq/page.tsx:65:1
+Error: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  63 |     </div>
+  64 |   );
+> 65 | }
+     | ^
+  66 |
+
+Parsing ecmascript source code failed 
+○ Compiling /_error ...
+ GET /exercises 200 in 3.3s (next.js: 29ms, application-code: 3.2s)
+ GET /api/auth/get-session 500 in 15.8s (next.js: 14.0s, application-code: 1799ms)
+ GET /calculators 200 in 2.1s (next.js: 1714ms, application-code: 416ms)
+ GET /calculators 200 in 467ms (next.js: 199ms, application-code: 268ms)
+ GET /blog 200 in 3.3s (next.js: 739ms, application-code: 2.6s)
+ GET /about 200 in 1114ms (next.js: 912ms, application-code: 202ms)
+ GET /about 200 in 1263ms (next.js: 852ms, application-code: 411ms)
+ GET /api/auth/get-session 200 in 282ms (next.js: 224ms, application-code: 58ms)
+ GET /contact 200 in 450ms (next.js: 294ms, application-code: 156ms)
+ GET /calculators 200 in 270ms (next.js: 127ms, application-code: 143ms)
+ GET /exercises 200 in 2.0s (next.js: 81ms, application-code: 1927ms)
+ GET /api/auth/get-session 200 in 404ms (next.js: 235ms, application-code: 168ms)
+ GET / 200 in 414ms (next.js: 171ms, application-code: 242ms)
+ GET /api/auth/get-session 200 in 136ms (next.js: 75ms, application-code: 60ms)
+ GET /api/auth/get-session 200 in 236ms (next.js: 211ms, application-code: 25ms)
+ GET /api/auth/get-session 200 in 109ms (next.js: 55ms, application-code: 54ms)
+ GET /exercises 200 in 5.0s (next.js: 48ms, application-code: 4.9s)
+ GET /login 200 in 613ms (next.js: 434ms, application-code: 179ms)
+ GET /contact 200 in 181ms (next.js: 84ms, application-code: 97ms)
+ GET /api/auth/get-session 200 in 77ms (next.js: 47ms, application-code: 30ms)
+ GET /api/auth/get-session 200 in 99ms (next.js: 84ms, application-code: 15ms)
+ GET / 200 in 302ms (next.js: 19ms, application-code: 283ms)
+ GET / 200 in 487ms (next.js: 33ms, application-code: 454ms)
+ GET /api/auth/get-session 200 in 58ms (next.js: 37ms, application-code: 21ms)
+ GET / 200 in 259ms (next.js: 13ms, application-code: 246ms)
+ GET /api/auth/get-session 200 in 118ms (next.js: 101ms, application-code: 17ms)
+ GET /api/auth/get-session 200 in 295ms (next.js: 148ms, application-code: 147ms)
+ GET / 200 in 755ms (next.js: 74ms, application-code: 681ms)
+ GET /api/auth/get-session 200 in 67ms (next.js: 38ms, application-code: 29ms)
+ GET / 200 in 204ms (next.js: 60ms, application-code: 144ms)
+ GET / 200 in 267ms (next.js: 41ms, application-code: 226ms)
+ GET /api/auth/get-session 200 in 404ms (next.js: 326ms, application-code: 79ms)
+ GET / 200 in 653ms (next.js: 12ms, application-code: 641ms)
+ GET /api/auth/get-session 200 in 212ms (next.js: 86ms, application-code: 125ms)
+ GET / 200 in 372ms (next.js: 59ms, application-code: 313ms)
+ GET /api/auth/get-session 200 in 69ms (next.js: 35ms, application-code: 33ms)
+ GET /api/auth/get-session 200 in 186ms (next.js: 101ms, application-code: 86ms)
+ GET / 200 in 1059ms (next.js: 186ms, application-code: 872ms)
+ GET /api/auth/get-session 200 in 30ms (next.js: 11ms, application-code: 19ms)
+ GET / 200 in 512ms (next.js: 43ms, application-code: 468ms)
+ GET /api/auth/get-session 200 in 245ms (next.js: 226ms, application-code: 18ms)
+[browser] Image with src "/images/cta.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+ GET / 200 in 472ms (next.js: 63ms, application-code: 409ms)
+ GET /api/auth/get-session 200 in 216ms (next.js: 194ms, application-code: 21ms)
+ GET / 200 in 482ms (next.js: 30ms, application-code: 452ms)
+ GET /api/auth/get-session 200 in 135ms (next.js: 117ms, application-code: 18ms)
+ GET /api/auth/get-session 200 in 58ms (next.js: 40ms, application-code: 18ms)
+ GET /api/auth/get-session 200 in 145ms (next.js: 121ms, application-code: 23ms)
+○ Compiling /_not-found/page ...
+ GET /admin/login 404 in 5.0s (next.js: 4.6s, application-code: 443ms)
+ GET /api/auth/get-session 200 in 275ms (next.js: 172ms, application-code: 103ms)
+ GET /admin 404 in 1515ms (next.js: 420ms, application-code: 1095ms)
+ GET /api/auth/get-session 200 in 105ms (next.js: 77ms, application-code: 28ms)
+ GET / 200 in 381ms (next.js: 104ms, application-code: 277ms)
+ GET /api/auth/get-session 200 in 181ms (next.js: 90ms, application-code: 90ms)
+ GET /api/auth/get-session 200 in 246ms (next.js: 224ms, application-code: 22ms)
+ GET /api/auth/get-session 200 in 72ms (next.js: 41ms, application-code: 30ms)
+ GET /login 200 in 328ms (next.js: 53ms, application-code: 275ms)
+[2m2026-08-13T09:05:20.920Z[0m [33mWARN[0m [1m[Better Auth]:[0m User not found
+ POST /api/auth/sign-in/email 401 in 3.0s (next.js: 49ms, application-code: 3.0s)
+ GET /api/auth/get-session 200 in 69ms (next.js: 47ms, application-code: 22ms)
